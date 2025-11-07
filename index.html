@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evalutation-tp-catalogue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="submit_produit">
+<h1>Ma petite boutique</h1>
+<form id="form_submit_produit">
+    <ul>
+      <li>
+        <label for="name_produit">Nom du produit :</label>
+        <input type="text" id="name_produit" name="produit_name" required />
+      </li>
+
+      <li>
+        <label for="price_produit">Prix du produit :</label>
+        <input type="number" id="price_produit" name="price_produit" min="0" step="0.01" required />
+      </li>
+
+      <li>
+        <label for="categorie">Catégorie :</label>
+        <select id="categorie" name="categorie" required>
+          <option value="">Choisir une catégorie</option>
+          <option value="tee-shirt">Tee-shirt</option>
+          <option value="sweat">Sweat</option>
+          <option value="pantalon">Pantalon</option>
+          <option value="jogging">Jogging</option>
+          <option value="chemise">Chemise</option>
+          <option value="accessoires">Accessoires</option>
+        </select>
+      </li>
+      <div class="button_tri">
+<button id="triPrix">Trier par prix croissant</button>
+<button id="triNom">Trier par nom</button>
+<button id="triCategorie">Trier par catégorie</button>
+      </div>
+      <li>
+        <button id="button_submit" type="submit">Ajouter le produit</button>
+      </li>
+      <div class="div_button_total">
+   <div class="div_button_total">
+    Total d'article : <span id="button_total">0</span>
+</div>
+      </div>
+    </ul>
+  </form>
+  </section>
+<div id="liste-produits"></div>
+<script src="Produit.js" defer></script>
+<script src="Catalogue.js" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>
